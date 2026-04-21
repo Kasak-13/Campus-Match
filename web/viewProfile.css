@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fdecec;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── HEADER ─── */
+header {
+  background-color: #a6163a;
+  padding: 0 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 16px rgba(166,22,58,0.18);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+
+.logo {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.88);
+  font-size: 14.5px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: white;
+  background: rgba(255,255,255,0.12);
+}
+
+nav a:last-child {
+  background: white;
+  color: #a6163a;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+nav a:last-child:hover {
+  background: #fff0f3;
+  transform: translateY(-1px);
+}
+
+/* ─── PAGE WRAPPER ─── */
+.container {
+  max-width: 1100px;
+  margin: 44px auto;
+  padding: 0 32px 60px;
+  animation: fadeUp 0.65s ease both;
+}
+
+/* ─── PROFILE HERO — full-width horizontal card ─── */
+.profile-header {
+  background-color: #a6163a;
+  border-radius: 22px;
+  padding: 40px 52px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 36px rgba(166,22,58,0.22);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.profile-header img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,0.35);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.profile-info h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: white;
+  margin-bottom: 6px;
+  letter-spacing: -0.3px;
+}
+
+.profile-info p {
+  color: rgba(255,255,255,0.65);
+  font-size: 14.5px;
+}
+
+/* ─── TWO-COLUMN GRID for skills ─── */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+/* ─── CARD ─── */
+.card {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 32px 36px;
+  box-shadow: 0 6px 24px rgba(166,22,58,0.16);
+}
+
+/* Projects card spans full width */
+.card.full {
+  margin-bottom: 0;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+/* ─── SKILLS ─── */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background 0.2s ease;
+}
+
+.skill.have {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.32);
+  color: white;
+}
+
+.skill.have:hover {
+  background: rgba(255,255,255,0.26);
+}
+
+.skill.learn {
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.20);
+  color: rgba(255,255,255,0.85);
+}
+
+.skill.learn:hover {
+  background: rgba(255,255,255,0.18);
+}
+
+/* ─── PROJECT CARDS ─── */
+.projects-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.project-card {
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 20px 22px;
+  border-radius: 14px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  background: rgba(255,255,255,0.17);
+  transform: translateY(-2px);
+}
+
+.project-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  color: rgba(255,255,255,0.68);
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.project-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #fdd;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.project-card a::after {
+  content: '→';
+}
+
+.project-card a:hover {
+  color: white;
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 860px) {
+  .skills-grid { grid-template-columns: 1fr; }
+  .projects-list { grid-template-columns: 1fr; }
+  .profile-header { padding: 32px 28px; gap: 20px; }
+  .profile-info h2 { font-size: 24px; }
+}
+
+@media (max-width: 600px) {
+  header { padding: 0 24px; }
+  .container { padding: 0 16px 40px; }
+  .card { padding: 24px 20px; }
+  .profile-header { flex-direction: column; text-align: center; }
+}

@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fdecec;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── HEADER ─── */
+header {
+  background-color: #a6163a;
+  padding: 0 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 16px rgba(166,22,58,0.18);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+
+.logo {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.88);
+  font-size: 14.5px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: white;
+  background: rgba(255,255,255,0.12);
+}
+
+nav a:last-child {
+  background: white;
+  color: #a6163a;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+nav a:last-child:hover {
+  background: #fff0f3;
+  transform: translateY(-1px);
+}
+
+/* ─── CONTAINER ─── */
+.container {
+  max-width: 860px;
+  margin: 44px auto;
+  padding: 0 24px 60px;
+  animation: fadeUp 0.65s ease both;
+}
+
+/* ─── PAGE HEADING ─── */
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #a6163a;
+  margin-bottom: 10px;
+  letter-spacing: -0.3px;
+}
+
+.heading-sub {
+  color: #b07080;
+  font-size: 14.5px;
+  margin-bottom: 32px;
+}
+
+/* ─── EMPTY STATE ─── */
+.no-requests {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 52px 30px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(166,22,58,0.20);
+}
+
+.no-requests p {
+  color: rgba(255,255,255,0.80);
+  font-size: 16px;
+}
+
+/* ─── REQUEST CARD ─── */
+.request-card {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 24px 32px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 6px 24px rgba(166,22,58,0.18);
+  border: 1.5px solid rgba(255,255,255,0.08);
+  transition: all 0.22s ease;
+}
+
+.request-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(166,22,58,0.26);
+  border-color: rgba(255,255,255,0.18);
+}
+
+/* ─── LEFT: avatar + info ─── */
+.request-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.request-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2.5px solid rgba(255,255,255,0.30);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.request-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.request-info p {
+  color: rgba(255,255,255,0.65);
+  font-size: 13.5px;
+}
+
+/* ─── ACTIONS ─── */
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 9px 22px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.20s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Accept — solid white */
+.btn.accept {
+  background: white;
+  color: #a6163a;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.btn.accept:hover {
+  background: #fff0f3;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+/* Reject — subtle outline */
+.btn.reject {
+  background: transparent;
+  color: rgba(255,255,255,0.75);
+  border: 1.5px solid rgba(255,255,255,0.35);
+}
+
+.btn.reject:hover {
+  background: rgba(255,255,255,0.10);
+  color: white;
+  border-color: rgba(255,255,255,0.60);
+  transform: translateY(-2px);
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 620px) {
+  header { padding: 0 24px; }
+  .container { padding: 0 16px 40px; }
+  .heading { font-size: 28px; }
+
+  .request-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 24px;
+    gap: 16px;
+  }
+
+  .actions { width: 100%; }
+  .btn { flex: 1; justify-content: center; }
+}

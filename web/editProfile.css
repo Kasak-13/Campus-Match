@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fdecec;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── HEADER ─── */
+header {
+  background-color: #a6163a;
+  padding: 0 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 16px rgba(166,22,58,0.18);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+
+.logo {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.88);
+  font-size: 14.5px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: white;
+  background: rgba(255,255,255,0.12);
+}
+
+nav a:last-child {
+  background: white;
+  color: #a6163a;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+nav a:last-child:hover {
+  background: #fff0f3;
+  transform: translateY(-1px);
+}
+
+/* ─── WRAPPER ─── */
+.profile-wrapper {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 24px 60px;
+  animation: fadeUp 0.65s ease both;
+}
+
+/* ─── PROFILE HEADER ─── */
+.profile-header {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 40px 30px 36px;
+  text-align: center;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 32px rgba(166,22,58,0.20);
+}
+
+.profile-header img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,0.35);
+  margin-bottom: 14px;
+  object-fit: cover;
+}
+
+.profile-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.profile-header p {
+  color: rgba(255,255,255,0.70);
+  font-size: 14px;
+}
+
+/* ─── CARD ─── */
+.card {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 36px 40px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 32px rgba(166,22,58,0.18);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+/* ─── INPUTS, SELECTS, TEXTAREA ─── */
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(255,255,255,0.22);
+  background: rgba(255,255,255,0.12);
+  color: white;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: rgba(255,255,255,0.50);
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: rgba(255,255,255,0.60);
+  background: rgba(255,255,255,0.18);
+}
+
+form select {
+  color: rgba(255,255,255,0.80);
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='rgba(255,255,255,0.6)' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+
+form select option {
+  background: #a6163a;
+  color: white;
+}
+
+form textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* ─── BUTTON ─── */
+form button {
+  width: 100%;
+  padding: 13px;
+  background: white;
+  color: #a6163a;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  margin-top: 4px;
+}
+
+form button:hover {
+  background: #fff0f3;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.16);
+}
+
+/* ─── SKILLS LIST ─── */
+.skills-list {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px 6px 14px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  gap: 6px;
+}
+
+.skill-tag.have {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.30);
+  color: white;
+}
+
+.skill-tag.learn {
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.22);
+  color: rgba(255,255,255,0.85);
+}
+
+/* Delete button — small circular X inside skill tag */
+.skill-tag form {
+  display: inline-flex !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.delete-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  height: 20px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: rgba(255,255,255,0.20) !important;
+  border: 1px solid rgba(255,255,255,0.40) !important;
+  border-radius: 50% !important;
+  color: white !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  box-shadow: none !important;
+  transform: none !important;
+  font-family: 'DM Sans', sans-serif !important;
+  transition: background 0.18s ease, border-color 0.18s ease !important;
+}
+
+.delete-btn:hover {
+  background: rgba(255,255,255,0.42) !important;
+  border-color: white !important;
+  transform: scale(1.12) !important;
+  box-shadow: none !important;
+}
+
+/* ─── PROJECT CARD ─── */
+.project-card {
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 16px 18px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.project-card h4 {
+  color: white;
+  margin-bottom: 6px;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+}
+
+.project-card p {
+  color: rgba(255,255,255,0.72);
+  font-size: 13.5px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.project-card a {
+  color: #fdd;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.project-card a:hover {
+  color: white;
+}
+
+/* ─── MESSAGE BANNERS ─── */
+.msg {
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.msg.error {
+  background: rgba(220, 30, 60, 0.12);
+  border: 1px solid rgba(220, 30, 60, 0.30);
+  color: #a6163a;
+}
+
+.msg.success {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.30);
+  color: white;
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 640px) {
+  header { padding: 0 24px; }
+  .profile-wrapper { padding: 0 16px 40px; }
+  .card { padding: 28px 24px; }
+  .profile-header h2 { font-size: 22px; }
+}

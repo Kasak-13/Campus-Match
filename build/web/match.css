@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fdecec;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── HEADER ─── */
+header {
+  background-color: #a6163a;
+  padding: 0 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 16px rgba(166,22,58,0.18);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+
+.logo {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.88);
+  font-size: 14.5px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  color: white;
+  background: rgba(255,255,255,0.12);
+}
+
+nav a:last-child {
+  background: white;
+  color: #a6163a;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+nav a:last-child:hover {
+  background: #fff0f3;
+  transform: translateY(-1px);
+}
+
+/* ─── CONTAINER ─── */
+.container {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 24px 60px;
+  animation: fadeUp 0.65s ease both;
+}
+
+/* ─── HEADING ─── */
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #a6163a;
+  text-align: center;
+  margin-bottom: 32px;
+  letter-spacing: -0.3px;
+}
+
+/* ─── NO MATCH ─── */
+.no-match {
+  text-align: center;
+  background-color: #a6163a;
+  color: white;
+  padding: 48px 30px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(166,22,58,0.20);
+}
+
+/* ─── MATCH CARD ─── */
+.match-card {
+  background-color: #a6163a;
+  border-radius: 20px;
+  padding: 24px 32px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 24px rgba(166,22,58,0.18);
+  border: 1.5px solid rgba(255,255,255,0.08);
+  transition: all 0.22s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 36px rgba(166,22,58,0.28);
+  border-color: rgba(255,255,255,0.20);
+}
+
+/* ─── LEFT SECTION ─── */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Avatar */
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid rgba(255,255,255,0.30);
+  flex-shrink: 0;
+}
+
+/* User Info */
+.user-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.user-info p {
+  color: rgba(255,255,255,0.68);
+  font-size: 13.5px;
+  margin-bottom: 2px;
+}
+
+/* Matched skills row */
+.match-skill {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: rgba(255,255,255,0.55);
+}
+
+.skill {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+  padding: 3px 11px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ─── ACTION BUTTONS ─── */
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 9px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  cursor: pointer;
+  transition: all 0.20s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* View — white outlined */
+.btn.view {
+  background: transparent;
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.50);
+}
+
+.btn.view:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: white;
+  transform: translateY(-1px);
+}
+
+/* Connect — solid white */
+.btn.connect {
+  background: white;
+  color: #a6163a;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.btn.connect:hover {
+  background: #fff0f3;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+/* More — subtle */
+.btn.more {
+  background: rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.80);
+  border: 1.5px solid rgba(255,255,255,0.18);
+}
+
+.btn.more:hover {
+  background: rgba(255,255,255,0.20);
+  color: white;
+  transform: translateY(-1px);
+}
+/* Toast base */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #333;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+    z-index: 999;
+}
+
+/* Show */
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Success */
+.toast.success {
+    background: #28a745;
+}
+
+/* Error */
+.toast.error {
+    background: #dc3545;
+}
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 680px) {
+  .match-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .heading { font-size: 28px; }
+}
