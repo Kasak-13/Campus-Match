@@ -27,7 +27,7 @@ Campus Match is a web-based application designed to help students find and conne
 ⚙️ How to Run
 
 1. Clone the repository
-2. Create a MySQL database named `campus`
+2. Create a MySQL database named `campus_match`
 3. Update database credentials in `application.properties`
 4. Run the project on Apache Tomcat
 
